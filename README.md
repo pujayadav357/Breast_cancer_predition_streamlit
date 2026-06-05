@@ -66,7 +66,7 @@ Breast_Cancer_Prediction/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Breast_Cancer_Prediction.git
+git clone https://github.com/pujayadav357/Breast_cancer_predition_streamlit.git
 ```
 
 ### Navigate to Project Directory
